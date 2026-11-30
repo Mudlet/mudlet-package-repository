@@ -48,8 +48,8 @@
                      "filename": "AchaeaRestock.mpackage",
                      "mpackage": "AchaeaRestock",
                         "title": "Rift restock list for Achaea",
-                     "uploaded": 1792532389,
-                      "version": "0.3.1"
+                     "uploaded": 1796027486,
+                      "version": "0.3.2"
                 },
                 {
                        "author": "PrincessSiren",
@@ -2639,5 +2639,5 @@
                       "version": "1"
                 }
               ],
-   "updated": "Mon Nov 30 04:00:23 2026"
+   "updated": "Mon Nov 30 08:32:00 2026"
 }
