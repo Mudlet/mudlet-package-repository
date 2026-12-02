@@ -1,13 +1,13 @@
 {
   "filename": "imperium_cal.mpackage",
   "mpackage": "imperium_cal",
-  "sha256": "c9877c61eaedd5dd32d25dd1722028f24aa30b417e41fc8f8fd5ce34ec9d7c33",
-  "version": "1.8.31",
+  "sha256": "9fa055ae02a5d8e1288226ecc68112764713cdb72a4bcc7daed2882b18f8e88f",
+  "version": "1.8.32",
   "repository": "Isithunzi000/arkadia-mpackage",
   "repositoryId": "1346062051",
   "workflow": ".github/workflows/sync-publish.yml",
   "ref": "refs/heads/main",
-  "commit": "2b344d6208ee72b56e9cc794c82197ec903f23db",
-  "runId": "41497485631",
-  "publishedAt": "2026-11-02T18:07:28.908Z"
+  "commit": "cccbd88fd9aaea488dec03d14f83b6a236215773",
+  "runId": "46955016261",
+  "publishedAt": "2026-12-02T19:42:46.995Z"
 }
