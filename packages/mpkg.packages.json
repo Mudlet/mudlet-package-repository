@@ -1791,8 +1791,8 @@
                          "icon": "packages/icons/generic_mapper.png",
                      "mpackage": "generic_mapper",
                         "title": "Semi-automatic mapping, designed to work with many MUDs.",
-                     "uploaded": 1796177067,
-                      "version": "2.1.32"
+                     "uploaded": 1796280916,
+                      "version": "2.1.33"
                 },
                 {
                        "author": "Vadi",
@@ -2128,8 +2128,8 @@
                          "icon": "packages/icons/mudlet-base-ui.png",
                      "mpackage": "mudlet-base-ui",
                         "title": "A starter interface with health bars, map and chat, built from what your game provides.",
-                     "uploaded": 1796177067,
-                      "version": "1.9.10"
+                     "uploaded": 1796280916,
+                      "version": "1.9.11"
                 },
                 {
                        "author": "Denarii",
@@ -2639,5 +2639,5 @@
                       "version": "1"
                 }
               ],
-   "updated": "Wed Dec  2 19:46:27 2026"
+   "updated": "Thu Dec  3 06:55:58 2026"
 }
