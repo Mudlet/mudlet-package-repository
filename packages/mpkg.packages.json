@@ -793,6 +793,15 @@
                       "version": "2.0.2"
                 },
                 {
+                       "author": "retromud contributors",
+                  "description": "Preinstalled on new RetroMUD profiles. Installs retromud-mapper and retromud-gui from the package repository if they are missing.",
+                     "filename": "RetroBootstrap.mpackage",
+                     "mpackage": "RetroBootstrap",
+                        "title": "Installs the RetroMUD mapper and GUI",
+                     "uploaded": 1796288332,
+                      "version": "1"
+                },
+                {
                        "author": "Odo",
                       "created": "2026-10-19T10:33:49+0000",
                   "description": "Automapper for Realm of Magic. Builds the map from GMCP Room.Info as you walk: rooms grouped into areas by the places you know, unexplored exits as stubs, doors and terrain colours. Click a room to walk there, or use walk to / walk stop / walk speed, and keep named bookmarks with walk remember / walk recall / walk forget. Type walk or rmap for help.",
@@ -2639,5 +2648,5 @@
                       "version": "1"
                 }
               ],
-   "updated": "Thu Dec  3 06:55:58 2026"
+   "updated": "Thu Dec  3 08:59:41 2026"
 }
