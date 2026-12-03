@@ -2288,8 +2288,8 @@
                      "filename": "retromud-mapper.mpackage",
                      "mpackage": "retromud-mapper",
                         "title": "RetroMUD mapper",
-                     "uploaded": 1795545825,
-                      "version": "0.0.27"
+                     "uploaded": 1796291066,
+                      "version": "0.0.28"
                 },
                 {
                        "author": "Vadi",
@@ -2648,5 +2648,5 @@
                       "version": "1"
                 }
               ],
-   "updated": "Thu Dec  3 08:59:41 2026"
+   "updated": "Thu Dec  3 09:44:57 2026"
 }
