@@ -111,68 +111,113 @@ end
 
 local pkg = {}
 
+-- Packages on main that could not be indexed. Skipping one quietly drops it from the
+-- listing with no signal, so they are collected and fail the run once the loop is done.
+local failures = {}
+
+-- Only package archives belong in the listing. The glob also matches the index itself and
+-- the icons directory, whose header and contents ls prints as well. Those were what the
+-- old silent skip was really for, so filter them out by name: then a package that will not
+-- open can be treated as the error it is.
+local function isPackageFile(path)
+    return path:match("^packages/[^/]+%.mpackage$") or path:match("^packages/[^/]+%.zip$")
+end
+
+-- Returns the listing entry for one package, or nil and the reason it cannot have one.
+local function readPackage(file)
+    local zfile, err = zip.open(file)
+    if not zfile then
+        return nil, "not a readable zip archive (" .. tostring(err) .. ")"
+    end
+
+    local f1 = zfile:open('config.lua')
+    if not f1 then
+        zfile:close()
+        return nil, "has no config.lua"
+    end
+    local s1 = f1:read("*a")
+    f1:close()
+
+    -- output config.lua and run it to gather the variables inside
+    local infoFile = io.open("config.lua", "w+")
+    infoFile:write(s1)
+    infoFile:close()
+    local ok, runErr = pcall(dofile, "config.lua")
+    if not ok then
+        zfile:close()
+        return nil, "its config.lua does not run: " .. tostring(runErr)
+    end
+
+    -- Extract icon if present
+    local iconUrl = nil
+    if icon then
+        iconUrl = extractIcon(zfile, mpackage, icon)
+    end
+    zfile:close()
+
+    return {
+        ["mpackage"] = mpackage,
+        ["author"] = author,
+        ["title"] = title,
+        ["description"] = description,
+        ["created"] = created,
+        ["version"] = version,
+        ["uploaded"] = getUploadTime(file),
+        ["filename"] = (file:gsub("packages/", "")),
+        ["icon"] = iconUrl
+    }
+end
+
+local function encodeIndex(packages)
+    local index = { ["name"] = "mudlet package repository listing", ["updated"] = os.date("%c"), ["packages"] = packages }
+    return json:encode_pretty(index, nil, { pretty = true, align_keys = true, array_newline = true, indent = "  " })
+end
+
 print("Running creation loop...")
 
--- loop through all .mpackage files in the directory
+-- loop through all package files in the directory
 local packagecount = 0
 for file in io.popen("ls -pa packages/*"):lines() do
-    clearPackageVariables()
-    print("Found "..file)
+    if isPackageFile(file) then
+        clearPackageVariables()
+        print("Found "..file)
 
-    -- read config.lua from the zip file
-    local zfile, err = zip.open(file)
-    if not err then
-        local f1, err = zfile:open('config.lua')
-        local s1 = f1:read("*a")
-
-        -- output config.lua and run it to gather the variables inside
-        infoFile = io.open("config.lua", "w+")
-        io.output(infoFile)
-        io.write(s1)
-        io.close(infoFile)
-        dofile("config.lua")
-
-        packagecount = packagecount + 1
-
-        -- Extract icon if present
-        local iconUrl = nil
-        if icon then
-            iconUrl = extractIcon(zfile, mpackage, icon)
-        end
-
-        -- insert package details in table
-        table.insert(pkg, {
-            ["mpackage"] = mpackage,
-            ["author"] = author,
-            ["title"] = title,
-            ["description"] = description,
-            ["created"] = created,
-            ["version"] = version,
-            ["uploaded"] = getUploadTime(file),
-            ["filename"] = file:gsub("packages/", ""),
-            ["icon"] = iconUrl
-        })
-
-        f1:close()
-        zfile:close()
-
-        -- Write JSON file after each package
-        local index = { ["name"] = "mudlet package repository listing", ["updated"] = os.date("%c"), ["packages"] = pkg }
-        local indexFile = io.open("packages/mpkg.packages.json", "w+")
-        io.output(indexFile)
-        io.write(json:encode_pretty(index, nil, { pretty = true, align_keys = true, array_newline = true, indent = "  " }))
-        io.close(indexFile)
-
-        -- Validate JSON after each package
-        local f = io.open("packages/mpkg.packages.json", "r")
-        local content = f:read("*a")
-        f:close()
-
-        local success, result = pcall(yajl.to_value, content)
-        if not success then
-            error("Generated JSON file failed YAJL validation after adding package " .. mpackage .. ": " .. tostring(result))
+        local entry, err = readPackage(file)
+        if entry then
+            table.insert(pkg, entry)
+            packagecount = packagecount + 1
+        else
+            print("FAILED " .. file .. ": " .. err)
+            table.insert(failures, file .. ": " .. err)
         end
     end
 end
 
 print("Finished processing " .. packagecount .. " packages in the repository.")
+
+-- Leaving the old index in place is not a harmless no-op: the workflow sees an unchanged
+-- tree, reports success, and mpkg keeps serving a stale listing (#824). Stop with an
+-- error before anything is written, so the run fails and files its issue.
+if #failures > 0 then
+    error(#failures .. " package(s) on main could not be indexed:\n  " .. table.concat(failures, "\n  "), 0)
+end
+if packagecount == 0 then
+    error("No packages were indexed: packages/ holds no .mpackage or .zip files.", 0)
+end
+
+-- Write the index once, now that it is complete, and only after checking that it parses.
+local content = encodeIndex(pkg)
+local success, result = pcall(yajl.to_value, content)
+if not success then
+    -- Name the culprit: encode the entries one at a time and report the first that breaks.
+    for _, entry in ipairs(pkg) do
+        if not pcall(yajl.to_value, encodeIndex({ entry })) then
+            error("Generated JSON failed YAJL validation at package " .. tostring(entry.mpackage) .. " (" .. entry.filename .. "): " .. tostring(result), 0)
+        end
+    end
+    error("Generated JSON failed YAJL validation: " .. tostring(result), 0)
+end
+
+local indexFile = io.open("packages/mpkg.packages.json", "w+")
+indexFile:write(content)
+indexFile:close()
