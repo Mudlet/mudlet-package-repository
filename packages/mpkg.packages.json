@@ -2292,6 +2292,16 @@
                       "version": "0.0.28"
                 },
                 {
+                       "author": "retromud contributors",
+                      "created": "2026-12-11T08:33:06+0000",
+                  "description": "Quality-of-life aliases and triggers for RetroMUD (www.retromud.org).",
+                     "filename": "retromud-qol.mpackage",
+                     "mpackage": "retromud-qol",
+                        "title": "RetroMUD quality of life",
+                     "uploaded": 1796978731,
+                      "version": "0.0.9"
+                },
+                {
                        "author": "Vadi",
                       "created": "2025-01-28T19:05:36+07:00",
                   "description": "Would you like to save the paragraph you've written to do something quickly? Now you can.\n\nDrag and drop this script into Mudlet, then hit __Ctrl+Page Up__ to save and __Ctrl+Page Down__ to load.",
@@ -2648,5 +2658,5 @@
                       "version": "1"
                 }
               ],
-   "updated": "Fri Dec 11 02:44:36 2026"
+   "updated": "Fri Dec 11 08:46:16 2026"
 }
