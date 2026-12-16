@@ -58,8 +58,8 @@
                      "filename": "AchaeaTalismans.mpackage",
                      "mpackage": "AchaeaTalismans",
                         "title": "See how far your talisman pieces get you in Achaea",
-                     "uploaded": 1795241040,
-                      "version": "0.4.4"
+                     "uploaded": 1797398394,
+                      "version": "0.4.6"
                 },
                 {
                        "author": "Caevora (caevorasmailbox@gmail.com)",
@@ -2658,5 +2658,5 @@
                       "version": "1"
                 }
               ],
-   "updated": "Tue Dec 15 15:41:29 2026"
+   "updated": "Wed Dec 16 05:20:53 2026"
 }
