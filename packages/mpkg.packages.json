@@ -2137,8 +2137,8 @@
                          "icon": "packages/icons/mudlet-base-ui.png",
                      "mpackage": "mudlet-base-ui",
                         "title": "A starter interface with health bars, map and chat, built from what your game provides.",
-                     "uploaded": 1796540804,
-                      "version": "1.9.12"
+                     "uploaded": 1797630534,
+                      "version": "1.9.14"
                 },
                 {
                        "author": "Denarii",
@@ -2658,5 +2658,5 @@
                       "version": "1"
                 }
               ],
-   "updated": "Wed Dec 16 13:06:55 2026"
+   "updated": "Fri Dec 18 21:49:34 2026"
 }
