@@ -2295,13 +2295,13 @@
                 },
                 {
                        "author": "retromud contributors",
-                      "created": "2026-12-16T13:02:12+0000",
+                      "created": "2026-12-19T17:14:04+0000",
                   "description": "Geyser GUI for RetroMUD (www.retromud.org): status bar and mapper host.",
                      "filename": "retromud-gui.mpackage",
                      "mpackage": "retromud-gui",
                         "title": "RetroMUD GUI",
-                     "uploaded": 1797426316,
-                      "version": "0.0.12"
+                     "uploaded": 1797700625,
+                      "version": "0.0.13"
                 },
                 {
                        "author": "retromud contributors",
@@ -2680,5 +2680,5 @@
                       "version": "1"
                 }
               ],
-   "updated": "Sat Dec 19 16:48:48 2026"
+   "updated": "Sat Dec 19 17:17:45 2026"
 }
