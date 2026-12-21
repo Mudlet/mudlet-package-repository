@@ -595,6 +595,17 @@
                       "version": "1.0.10"
                 },
                 {
+                       "author": "MorgenGrauen",
+                      "created": "2024-07-27T10:25:56+0000",
+                  "description": "MorgenGrauen in Mudlet\n======================\n\nHier finden sich [Mudlet](https://github.com/Mudlet/Mudlet)-Skripte für das MUD [MorgenGrauen](http://mg.mud.de). \n\nDas hier enthaltene Bündel an Skripten wird seit 2013 immer weiter entwickelt.\n\nWer Fehlerberichte, Anregungen oder Hinweise für Verbesserungen hat, nur her damit.\n\nFalls du deine Skripte mit einbringen möchtest, gibt es hier ein paar [Hinweise für Entwickler](https://github.com/MorgenGrauen/mg-mudlet/blob/master/readme/entwickler.md).\n\nViele Grüße [von den Autoren](https://github.com/MorgenGrauen/mg-mudlet/blob/master/readme/version.md). Kontakt im Spiel, über die MG Webseite, Github, Social Media, usw.\n\n\nWas schon funktioniert\n----------------------\n\n* Hilfreiche Funktionen\n   * Mapper malt (fast) automatisch Karten\n   * Bewegung mittels Nummerntasten am Keypad\n   * Unterstützung für Wegeskripte, wie aus TinyFugue bekannt (\"go\" & \"dopath\")\n   * Umlaute werden bei Eingabe erkannt & beim Versand durch Äquivalente ersetzt\n\n* Farbige Hervorhebungen  \n   * Kommunikation wie Ebenen, Mitteilungen, Team, uvm.\n   * Infos zur Bewegung wie z.B. sichtbare Ausgänge, Fluchtmeldung.\n \n* Statusleiste zeigt allgemeine Infos des Spielers\n   * Lebenspunkte & Konzentration\n   * Vorsicht, ggf. Fluchtrichtung\n   * ggf. Vergiftungen\n   * (Manche Teile des \"reports\" haben Voraussetzungen, die im Spiel erfüllt werden müssen)\n\n* Statusleiste zeigt allgemeine Infos zum Raum, in dem sich der Spieler aktuell befindet:\n   * Wie wird der Raum kurz genannt? \n   * Zu welcher Region gehört er? \n   * Ist man in einer Parallelwelt? (Dazu muss man an einer Kugel an\n     einem Seherportal vorbeilaufen.)\n\n\nWas noch nicht enthalten ist\n------------------\n\n* Kampfscroll reduzieren\n* Skripte für einzelne Gilden\n* Detailiertere Bedienungsanleitung \n\n\nKurzanleitung\n-------------\n\n0. Ggf. natürlich erstmal [Mudlet installieren](http://www.mudlet.org/download)\n   * Neues Mudlet Profil erstellen \n   * Verbinden zu _mg.mud.de_ Port _23_ \n   * (Weitere Charaktere benötigen eigene Profile)\n\n1. Dieses [Skript-Paket fürs MorgenGrauen](https://github.com/MorgenGrauen/mg-mudlet/releases/latest/download/MorgenGrauen.mpackage) herunterladen. (Rechte Maustaste, Speichern unter ...)\n\n2. In Mudlet einfügen per Drag & Drop.\n   * Die o.g. Datei nehmen und auf das Mudlet-Fenster fallen lassen.\n   * (Kontrolle möglich über _Menu_ - _Package Manager_ - hier sollten nun \"MorgenGrauen\" als letztes erscheinen)\n   * (Drag & Drop funktioniert seit Mudlet 4.8 also Mitte 2020)\n   * (Alternativ im Paketmanager auf Importieren klicken und dort die zuvor gespeicherte Datei angeben)\n\n3. Fertig, Skripte können nun benutzt werden.\n   * Ggf. einmal neu verbinden, damit alles richtig lädt.\n   * Auf Wunsch Skripte wieder entfernen:  Im Paket-Manager den Eintrag \"MorgenGrauen\" wählen & _Uninstall_ klicken\n   * Schon kann es wieder von vorne losgehen! :)\n",
+                     "filename": "MorgenGrauen.mpackage",
+                         "icon": "packages/icons/MorgenGrauen.png",
+                     "mpackage": "MorgenGrauen",
+                        "title": "Ein Bündel hilfreicher Skripte im MorgenGrauen",
+                     "uploaded": 1797810442,
+                      "version": "2.1"
+                },
+                {
                        "author": "Demonnic",
                       "created": "2024-04-14T13:54:22-0400",
                   "description": "A helper package for reloading packages created by muddler automatically",
@@ -2680,5 +2691,5 @@
                       "version": "1"
                 }
               ],
-   "updated": "Sun Dec 20 21:24:46 2026"
+   "updated": "Mon Dec 21 00:27:55 2026"
 }
