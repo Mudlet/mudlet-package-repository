@@ -190,14 +190,14 @@
                 },
                 {
                        "author": "gesslar",
-                      "created": "2026-06-26T04:17:51+0000",
+                      "created": "2026-12-24T07:38:11+0000",
                   "description": "# Caffeine\n\nSend a keepalive message every ~150,000,000,000,000 picoseconds.\n\nFor the nerds out there, the keepalive is just sending `IAC NOP`.\n\n## What it does\n\nCaffeine helps keep your MUD session from being dropped while you're idle.\nEvery couple of minutes it quietly pokes the connection so your router,\nfirewall, or the MUD itself doesn't decide you've wandered off and cut\nyou loose. Nothing is printed, nothing is sent in-game — you won't see\na thing.\n\n## Usage\n\n| Alias           | What it does                                       |\n| --------------- | -------------------------------------------------- |\n| `/caffeine`     | Show how often the keepalive is being sent.        |\n| `/caffeine <N>` | Send the keepalive every `N` seconds (minimum 60). |\n\nThe default is every **150 seconds** (2.5 minutes), which is frequent\nenough to beat most idle timeouts. Your setting is remembered between\nMudlet sessions.\n\n## License\n\n`caffeine` is released under the [0BSD](LICENSE.txt).\n",
                      "filename": "Caffeine.mpackage",
                          "icon": "packages/icons/Caffeine.png",
                      "mpackage": "Caffeine",
                         "title": "A keepalive pinger thinger.",
-                     "uploaded": 1783032663,
-                      "version": "1.7.0"
+                     "uploaded": 1798100494,
+                      "version": "1.7.2"
                 },
                 {
                        "author": "gesslar",
@@ -2701,5 +2701,5 @@
                       "version": "1"
                 }
               ],
-   "updated": "Wed Dec 23 20:44:29 2026"
+   "updated": "Thu Dec 24 08:22:27 2026"
 }
