@@ -1,13 +1,13 @@
 {
   "filename": "arkadia_mudlet_arksylab.mpackage",
   "mpackage": "arkadia_mudlet_arksylab",
-  "sha256": "078e5e0d369c9ad9e9fc45e9f0274b8f08be04c0d8efb861d7d8dbceaea56869",
-  "version": "1.0.5",
+  "sha256": "6e8865e5748ff8c57fcbb3fc900eaf84604b48b80ae901e6d495c2db382d330d",
+  "version": "1.0.6",
   "repository": "Isithunzi000/arkadia-mpackage",
   "repositoryId": "1346062051",
   "workflow": ".github/workflows/sync-publish.yml",
   "ref": "refs/heads/main",
-  "commit": "62a9a5b9085df89da9641ec39e78de3474acdab3",
-  "runId": "51566823930",
-  "publishedAt": "2026-12-24T10:35:29.729Z"
+  "commit": "af8ab252a4a0440a9baf0fadaa08c33b2175694c",
+  "runId": "51594660930",
+  "publishedAt": "2026-12-24T13:27:50.148Z"
 }
