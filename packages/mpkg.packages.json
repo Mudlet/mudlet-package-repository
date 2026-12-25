@@ -1285,6 +1285,16 @@
                       "version": "1.0.5"
                 },
                 {
+                       "author": "Isithunzi000",
+                      "created": "2026-10-06T19:27:24+00:00",
+                  "description": "E2E szyfrowany komunikator: teksty, obrazki i wiadomości głosowe między sparowanymi graczami. Serwer gry widzi wyłącznie zaszyfrowane ramki (alias /arkszept). E2E encrypted messenger: text, images and voice messages between paired players. The game server sees only encrypted frames (alias /arkszept).",
+                     "filename": "arkadia_mudlet_arkszept.mpackage",
+                     "mpackage": "arkadia_mudlet_arkszept",
+                        "title": "ArkSzept",
+                     "uploaded": 1798178402,
+                      "version": "1.10.13"
+                },
+                {
                        "author": "Greg",
                       "created": "2013-06-24T03:16:51+00:00",
                   "description": "An ASCII-based compass script for RetroMUD, designed to help map and navigate game environments in Lua. The script provides visual directional indicators and tracking functionality for mapping MUD game spaces. It appears to be a utility tool for players or developers looking to create navigational aids within text-based multiplayer game environments.\n\n---\nThis package was originally shared on the [Mudlet Forums](https://forums.mudlet.org/viewtopic.php?f=6&t=3498&sid=77f29e53407d5a2046fa27119a2c55b0) by the author. We’ve automatically listed it here on packages.mudlet.org so more users can discover and benefit from it. Please let us know if you have any questions or concerns - thanks for contributing to the Mudlet community!",
@@ -2711,5 +2721,5 @@
                       "version": "1"
                 }
               ],
-   "updated": "Thu Dec 24 12:13:56 2026"
+   "updated": "Fri Dec 25 06:00:38 2026"
 }
