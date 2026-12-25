@@ -2244,6 +2244,16 @@
                       "version": "1"
                 },
                 {
+                       "author": "iLPdev (Stack)",
+                      "created": "2026-12-25T19:03:13.677012+00:00",
+                  "description": "Alias-triggered now-playing announcements for MUDs, powered by ListenBrainz (free) or Last.fm",
+                     "filename": "nowplaying-0.3.3-alpha.mpackage",
+                     "mpackage": "nowplaying",
+                        "title": "NowPlaying",
+                     "uploaded": 1798226245,
+                      "version": "0.3.3-alpha"
+                },
+                {
                        "author": "fordpinto",
                       "created": "2020-03-12T23:18:08+00:00",
                   "description": "MLObj is a Lua library for Mudlet that provides enhanced management of dynamic triggers and timers, offering improved garbage collection, state tracking, and searchability. It allows developers to create, enable/disable, and automatically clean up triggers and timers with more control and readability compared to native Mudlet APIs. The library supports multiple trigger types (like REGEX, PROMPT, LINE) and provides methods for tracking, searching, and managing these objects throughout their lifecycle.\n\n---\nThis package was originally shared on the [Mudlet Forums](https://forums.mudlet.org/viewtopic.php?f=6&t=22855&sid=5a7771a7f60fc59e653267903efc59fd) by the author. We’ve automatically listed it here on packages.mudlet.org so more users can discover and benefit from it. Please let us know if you have any questions or concerns - thanks for contributing to the Mudlet community!",
@@ -2721,5 +2731,5 @@
                       "version": "1"
                 }
               ],
-   "updated": "Fri Dec 25 13:22:06 2026"
+   "updated": "Fri Dec 25 19:18:13 2026"
 }
