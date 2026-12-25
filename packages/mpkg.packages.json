@@ -222,14 +222,14 @@
                 },
                 {
                        "author": "gesslar",
-                      "created": "2026-11-06T15:49:23+0000",
+                      "created": "2026-12-25T06:48:30+0000",
                   "description": "# Chatter\n\nGMCP Chat Package for Mudlet.\n\n## Syntax\n\n`chatter [command]`\n\n* `chatter add <channel> to <group>` - Add a channel to a group.\n* `chatter remove <channel> from <group>` - Remove a channel from a group.\n* `chatter mute <channel>` - Mute a channel.\n* `chatter unmute <channel>` - Unmute a channel.\n* `chatter list <group>` - List the channels in a group.\n* `chatter list all`- List all channels and groups.\n* `chatter toggle` - Toggle the visibility of the chatter window.\n* `chatter show` - Show the chatter window.\n* `chatter hide` - Hide the chatter window.\n* `chatter flash` - Flash the chatter window.\n* `chatter lock` - Lock the chatter window to prevent it from being changed.\n* `chatter unlock` - Unlock the chatter window.\n* `chatter minimize` - Minimize the chatter window.\n* `chatter restore` - Restore the chatter window from minimized state.\n* `chatter save` - Save the chatter window lock, visibility, and position.\n* `chatter load` - Load the last saved chatter window lock, visibility, and position.\n* `chatter size` - Set the font size for the chatter window.\n\n## License\n\n`chatter` is released under the [0BSD](https://opensource.org/license/0bsd).\n",
                      "filename": "Chatter.mpackage",
                          "icon": "packages/icons/Chatter.png",
                      "mpackage": "Chatter",
                         "title": "Manage messages on channels in a separate window using GMCP.",
-                     "uploaded": 1794049475,
-                      "version": "2.5.0"
+                     "uploaded": 1798182225,
+                      "version": "2.5.1"
                 },
                 {
                        "author": "gesslar",
@@ -2721,5 +2721,5 @@
                       "version": "1"
                 }
               ],
-   "updated": "Fri Dec 25 06:38:38 2026"
+   "updated": "Fri Dec 25 07:04:49 2026"
 }
