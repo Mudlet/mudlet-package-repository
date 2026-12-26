@@ -2245,13 +2245,14 @@
                 },
                 {
                        "author": "iLPdev (Stack)",
-                      "created": "2026-12-25T19:03:13.677012+00:00",
+                      "created": "2026-12-25T19:37:59.722241+00:00",
                   "description": "Alias-triggered now-playing announcements for MUDs, powered by ListenBrainz (free) or Last.fm",
-                     "filename": "nowplaying-0.3.3-alpha.mpackage",
+                     "filename": "nowplaying-0.3.4-alpha.mpackage",
+                         "icon": "packages/icons/nowplaying.png",
                      "mpackage": "nowplaying",
                         "title": "NowPlaying",
-                     "uploaded": 1798226245,
-                      "version": "0.3.3-alpha"
+                     "uploaded": 1798270668,
+                      "version": "0.3.4-alpha"
                 },
                 {
                        "author": "fordpinto",
@@ -2731,5 +2732,5 @@
                       "version": "1"
                 }
               ],
-   "updated": "Fri Dec 25 19:18:13 2026"
+   "updated": "Sat Dec 26 07:38:30 2026"
 }
