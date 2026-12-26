@@ -1281,8 +1281,8 @@
                      "filename": "arkadia_mudlet_arksylab.mpackage",
                      "mpackage": "arkadia_mudlet_arksylab",
                         "title": "ArkSylab",
-                     "uploaded": 1798114383,
-                      "version": "1.0.5"
+                     "uploaded": 1798284932,
+                      "version": "1.0.6"
                 },
                 {
                        "author": "Isithunzi000",
@@ -2732,5 +2732,5 @@
                       "version": "1"
                 }
               ],
-   "updated": "Sat Dec 26 07:38:30 2026"
+   "updated": "Sat Dec 26 11:36:13 2026"
 }
