@@ -2,6 +2,16 @@
       "name": "mudlet package repository listing",
   "packages": [
                 {
+                       "author": "Norea Armozel & Mike Edwards",
+                      "created": "2026-12-26T22:16:36-0500",
+                  "description": "Reads 3Kingdoms MIP for vitals, guild lines, chat, tells, room data, and server status. Includes optional speedwalking and combat routes.",
+                     "filename": "3Klient.mpackage",
+                     "mpackage": "3Klient",
+                        "title": "3Kingdoms vitals and chat for Mudlet",
+                     "uploaded": 1798343860,
+                      "version": "0.3.1"
+                },
+                {
                        "author": "dead",
                       "created": "2026-02-28T14:59:43-06:00",
                   "description": "Provide affect tracking, colored tick timer and map on left side.\n\nBonus: Helps to center the main window.\n\nEdit the script to add or remove affects you want always displayed, even when down",
@@ -2430,13 +2440,13 @@
                 },
                 {
                        "author": "3Klient contributors",
-                      "created": "2026-12-23T14:29:53-0600",
-                  "description": "Optional Sii guild helpers for 3Klient, with opt-in automation.",
+                      "created": "2026-12-26T22:15:21-0500",
+                  "description": "Optional Sii guild helpers for 3Klient, with automation enabled by default.",
                      "filename": "siibot3k.mpackage",
                      "mpackage": "siibot3k",
                         "title": "3Kingdoms Sii guild add-on",
-                     "uploaded": 1798058632,
-                      "version": "0.3.0"
+                     "uploaded": 1798342196,
+                      "version": "0.3.1"
                 },
                 {
                        "author": "evenel",
@@ -2732,5 +2742,5 @@
                       "version": "1"
                 }
               ],
-   "updated": "Sat Dec 26 11:36:13 2026"
+   "updated": "Sun Dec 27 03:58:58 2026"
 }
