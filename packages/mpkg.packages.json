@@ -2430,13 +2430,13 @@
                 },
                 {
                        "author": "3Klient contributors",
-                      "created": "2026-12-23T14:29:53-0600",
-                  "description": "Optional Sii guild helpers for 3Klient, with opt-in automation.",
+                      "created": "2026-12-26T22:15:21-0500",
+                  "description": "Optional Sii guild helpers for 3Klient, with automation enabled by default.",
                      "filename": "siibot3k.mpackage",
                      "mpackage": "siibot3k",
                         "title": "3Kingdoms Sii guild add-on",
-                     "uploaded": 1798058632,
-                      "version": "0.3.0"
+                     "uploaded": 1798342196,
+                      "version": "0.3.1"
                 },
                 {
                        "author": "evenel",
@@ -2732,5 +2732,5 @@
                       "version": "1"
                 }
               ],
-   "updated": "Sat Dec 26 11:36:13 2026"
+   "updated": "Sun Dec 27 03:30:39 2026"
 }
