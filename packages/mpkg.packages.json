@@ -708,6 +708,17 @@
                       "version": "1"
                 },
                 {
+                       "author": "NarutoMUD",
+                      "created": "2026-12-25T00:00:00Z",
+                  "description": "### NarutoMUD HUD\n\nA GMCP-driven status panel and lightweight automapper for **NarutoMUD**.\nIts colours and behaviour mirror the official NarutoMUD web client.\n\nConnect to `narutomud.com`, port `4545`.\n\n**Panel**\n- Health / Chakra / Stamina / XP gauges (Health pulses red when low/critical)\n- STR-LCK stats with LSC training %\n- Body-part status (head / arms / chest / legs)\n- Active affects (permanent ones show no timer)\n- Ryo / Bank, all numbers digit-grouped\n\n**Map**\n- Builds the world map automatically from room data as you walk\n\n**Aliases**\n- `hud` - show/hide the panel\n- `hudmap` - show/hide the map\n\nIf Mudlet's starter interface is also showing, `baseui hide` puts it away.\n",
+                     "filename": "NarutoMUD_HUD.mpackage",
+                         "icon": "packages/icons/NarutoMUD HUD.png",
+                     "mpackage": "NarutoMUD HUD",
+                        "title": "Live GMCP HUD for NarutoMUD - vitals, stats, body, affects + automapper",
+                     "uploaded": 1798344224,
+                      "version": "1.1.0"
+                },
+                {
                        "author": "Oneymus",
                       "created": "2024-06-28T14:07:07+04:00",
                   "description": "N, S, E, W, NW, NE, SW, SE, IN, OUT, UP, DOWN\nassigned to the number pad.",
@@ -2742,5 +2753,5 @@
                       "version": "1"
                 }
               ],
-   "updated": "Sun Dec 27 03:58:58 2026"
+   "updated": "Sun Dec 27 04:04:20 2026"
 }
