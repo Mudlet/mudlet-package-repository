@@ -1885,8 +1885,8 @@
                          "icon": "packages/icons/generic_mapper.png",
                      "mpackage": "generic_mapper",
                         "title": "Semi-automatic mapping, designed to work with many MUDs.",
-                     "uploaded": 1796280916,
-                      "version": "2.1.33"
+                     "uploaded": 1798474317,
+                      "version": "2.1.34"
                 },
                 {
                        "author": "Vadi",
@@ -2764,5 +2764,5 @@
                       "version": "1"
                 }
               ],
-   "updated": "Sun Dec 27 04:07:30 2026"
+   "updated": "Mon Dec 28 16:12:35 2026"
 }
