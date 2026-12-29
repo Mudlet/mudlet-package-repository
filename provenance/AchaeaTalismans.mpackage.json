@@ -1,13 +1,13 @@
 {
   "filename": "AchaeaTalismans.mpackage",
   "mpackage": "AchaeaTalismans",
-  "sha256": "06b6741824189cb206c07f0126c526fa73b78b10924c5f3e246713b96e697b92",
-  "version": "0.4.6",
+  "sha256": "fbba3de072286ab36f60816cb0da3aa5831545dedbdf6daee122b36506ccc294",
+  "version": "0.5.1",
   "repository": "PrincessSiren/achaea-talismans",
   "repositoryId": "1460427419",
   "workflow": ".github/workflows/release.yml",
-  "ref": "refs/tags/v0.4.6",
-  "commit": "ba13f91850f5689b181c9e173b3c0562fb81449a",
-  "runId": "48935859106",
-  "publishedAt": "2026-12-12T05:22:55.782Z"
+  "ref": "refs/tags/v0.5.1",
+  "commit": "30f96156c492c49bf86d98be1cbe3d5332815a59",
+  "runId": "52466423133",
+  "publishedAt": "2026-12-29T06:41:54.044Z"
 }
