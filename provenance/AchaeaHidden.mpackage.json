@@ -1,13 +1,13 @@
 {
   "filename": "AchaeaHidden.mpackage",
   "mpackage": "AchaeaHidden",
-  "sha256": "386ea0842d945ec4f1ac8d57e98331c5a36975f84a1c8d953ddffdea200e3912",
-  "version": "0.4.2",
+  "sha256": "2f701bfcd68faf5ad2d8c85b2d383eb05ebbfd8657c0abcd14ba1caf7731e9ec",
+  "version": "0.5.1",
   "repository": "PrincessSiren/achaea-hidden",
   "repositoryId": "1399072257",
   "workflow": ".github/workflows/release.yml",
-  "ref": "refs/tags/v0.4.2",
-  "commit": "ace3659f6427b22138f956700fc1b94b05b9c905",
-  "runId": "39727798012",
-  "publishedAt": "2026-10-22T05:24:21.038Z"
+  "ref": "refs/tags/v0.5.1",
+  "commit": "516e7a887005819b1316e0c1400fb322d427f4ae",
+  "runId": "52460318231",
+  "publishedAt": "2026-12-29T05:57:26.905Z"
 }
