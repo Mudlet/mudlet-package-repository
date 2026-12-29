@@ -43,13 +43,13 @@
                 },
                 {
                        "author": "PrincessSiren",
-                      "created": "2026-10-02",
-                  "description": "# AchaeaHidden\n\nWhen a venom gives you an affliction without saying which, clear the queue and\ndiagnose.\n\nThe game's whole notice is one line:\n\n```\nYou are confused as to the effects of the venom.\n```\n\nOn that line the package sends `clearqueue all` and then `queue add bal\ndiagnose`, so the diagnose runs as soon as you have balance. A second\nbite inside two seconds sends nothing more.\n\n```\nhidden\nhidden off\nhidden clear off\nhidden send queue add bal diagnose\n```\n\n`hidden` is the full command list. What it sends is a setting, so it can be\nchanged without rebuilding anything.\n\nIt also predicts recklessness. Recklessness makes your prompt read full health\nand mana whatever you really have, so when the prompt after that venom line,\nor after a bleeding tick of more than 50, reads exactly full, the package\nsends\n\n```\ncuring predict recklessness\n```\n\nso server-side curing can treat it without waiting for the diagnose. It sends\nthis once, and again only after recklessness has been cured, a prompt has read\nbelow full, or you have logged in again. This is on by default; `hidden\nreckless off` turns it off.\n\nSource and licence (GPL-3.0-or-later): https://github.com/PrincessSiren/achaea-hidden",
+                      "created": "2026-12-28",
+                  "description": "# AchaeaHidden\n\nWhen a venom gives you an affliction without saying which, clear the queue and\ndiagnose.\n\nThe game's whole notice is one line:\n\n```\nYou are confused as to the effects of the venom.\n```\n\nOn that line the package sends `clearqueue all` and then `queue add bal\ndiagnose`, so the diagnose runs as soon as you have balance. A second\nbite inside two seconds sends nothing more.\n\n```\nhidden\nhidden off\nhidden clear off\nhidden send queue add bal diagnose\n```\n\n`hidden` is the full command list. What it sends is a setting, so it can be\nchanged without rebuilding anything.\n\nIt answers denizens and leaves the line alone when a player's attack brought it,\nsince the equilibrium a diagnose spends may be what a cure is waiting for.\n`hidden pvp on` answers players too.\n\nIt also predicts recklessness. Recklessness makes your prompt read full health\nand mana whatever you really have, so when the prompt after that venom line,\nor after a bleeding tick of more than 50, reads exactly full, the package\nsends\n\n```\ncuring predict recklessness\n```\n\nso server-side curing can treat it without waiting for the diagnose. It sends\nthis once, and again only after recklessness has been cured, a prompt has read\nbelow full, or you have logged in again. This is on by default; `hidden\nreckless off` turns it off.\n\nSource and licence (GPL-3.0-or-later): https://github.com/PrincessSiren/achaea-hidden",
                      "filename": "AchaeaHidden.mpackage",
                      "mpackage": "AchaeaHidden",
                         "title": "Diagnose a hidden affliction in Achaea",
-                     "uploaded": 1792646805,
-                      "version": "0.4.2"
+                     "uploaded": 1798524010,
+                      "version": "0.5.1"
                 },
                 {
                        "author": "PrincessSiren",
@@ -2764,5 +2764,5 @@
                       "version": "1"
                 }
               ],
-   "updated": "Mon Dec 28 19:31:56 2026"
+   "updated": "Tue Dec 29 06:01:29 2026"
 }
