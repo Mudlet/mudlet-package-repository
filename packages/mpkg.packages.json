@@ -2426,8 +2426,8 @@
                          "icon": "packages/icons/run-lua-code.png",
                      "mpackage": "run-lua-code",
                         "title": "Run Lua code directly from the command line.",
-                     "uploaded": 1787910230,
-                      "version": "6"
+                     "uploaded": 1798639213,
+                      "version": "7"
                 },
                 {
                        "author": "kaeus",
@@ -2764,5 +2764,5 @@
                       "version": "1"
                 }
               ],
-   "updated": "Tue Dec 29 23:25:03 2026"
+   "updated": "Wed Dec 30 14:01:15 2026"
 }
