@@ -2389,13 +2389,13 @@
                 },
                 {
                        "author": "retromud contributors",
-                      "created": "2026-12-12T08:43:32+0000",
+                      "created": "2026-12-31T16:18:54+0000",
                   "description": "Quality-of-life aliases and triggers for RetroMUD (www.retromud.org).",
                      "filename": "retromud-qol.mpackage",
                      "mpackage": "retromud-qol",
                         "title": "RetroMUD quality of life",
-                     "uploaded": 1797065381,
-                      "version": "0.0.10"
+                     "uploaded": 1798734839,
+                      "version": "0.0.14"
                 },
                 {
                        "author": "Vadi",
@@ -2764,5 +2764,5 @@
                       "version": "1"
                 }
               ],
-   "updated": "Wed Dec 30 14:01:15 2026"
+   "updated": "Thu Dec 31 16:34:36 2026"
 }
